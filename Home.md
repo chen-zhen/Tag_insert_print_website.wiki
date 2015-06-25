@@ -1,8 +1,8 @@
 # 單機版 輸入標籤轉換網站
-主要為公司製作標籤產生器，只需填入資訊後按下列印即可轉換成，本公司專屬的出貨標籤，免伺服器只需瀏覽器開啟就可執行。
+主要為公司製作標籤產生器，只需填入資訊後按下列印即可轉換成，本公司專屬的出貨標籤，免伺服器只需瀏覽器開啟即可執行。
 ![標籤結果](https://lh3.googleusercontent.com/-i8jysksQHXc/VYv8yC3y-5I/AAAAAAAAAFU/fj0qJkq5DNo/s865/tag_print.png)
 
-只需要輸入完正確的內容按下列印，即可轉換成標籤格式和正確的數量，可列印出。
+只需要輸入完正確的內容按下列印，即可轉換成標籤格式和正確的數量。
 ![首頁圖](https://lh3.googleusercontent.com/-kH2zHLKK6iY/VYvJZnrOBjI/AAAAAAAAAEQ/fzwVY2O94Ww/s1204/index_print.png)
 
 
