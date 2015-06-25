@@ -5,6 +5,11 @@ Welcome to the Tag_insert_print_website wiki!
 ![首頁圖](https://lh3.googleusercontent.com/-kH2zHLKK6iY/VYvJZnrOBjI/AAAAAAAAAEQ/fzwVY2O94Ww/s1204/index_print.png)
 只需要輸入完正確的內容按下列印，即可轉換成標籤格式和正確的數量，可列印出。
 
+計算每5個標籤自動換頁
+![print_code](https://lh3.googleusercontent.com/-VBZlly3kMBc/VYv96wOwvxI/AAAAAAAAAFo/ezSruv2xJ1w/s512/open_print_code.png)
+
+當自動列印時需要換頁，遇到此css會自動換頁
+<p style="page-break-after: always">
 
 
 
