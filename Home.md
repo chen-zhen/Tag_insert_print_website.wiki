@@ -11,6 +11,6 @@ Welcome to the Tag_insert_print_website wiki!
 ![print_code](https://lh3.googleusercontent.com/-VBZlly3kMBc/VYv96wOwvxI/AAAAAAAAAFo/ezSruv2xJ1w/s512/open_print_code.png)
 
 當自動列印時需要換頁，遇到此css會自動換頁。
-style="page-break-after: always"
+`<p style="page-break-after: always">`
 
 
